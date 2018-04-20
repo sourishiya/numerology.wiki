@@ -21,3 +21,4 @@ The Centre has launched 99 smart cities in two years. The first batch of 20 citi
 
 <br>
 #CyberSecurity #InternetOfThings #EUINStandards #Design #Retail #Corporate #Hospitality #Branding #Environments #Digital #Packaging #Creative #Consulting #Sustainable #Solatube #modernfold #FoldingWalls #Glass #RogerWilliams #BotanicalGarden #TradeShow #smartcities #smartcity #getmeexperts #consultant #expert #projectmanagement #urbanplanning #infrastructure #humanresource
+<br> LinkedIn Article Link: https://www.linkedin.com/pulse/company-which-assisting-pmcs-corporates-exceptionally-sourishiya/?published=t
